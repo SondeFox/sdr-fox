@@ -20,6 +20,9 @@ publishing. Do not rely on redirects from the former personal location.
 | --- | --- | --- | --- |
 | Osmocom rtl-sdr | Public hardware-protocol reference | GPL-2.0-or-later | Interface facts and hardware behavior only; do not copy implementation expression |
 | desperado rs-rtl | Streaming-design acknowledgement | MIT | Retain its copyright/license acknowledgement when applicable |
+| librtlsdr-rs (named `librtlsdr-rs-pure` in `sdr-fox-core`) | Named as another Rust driver for this hardware that keeps tuner errors in a separate enum | GPL-2.0-or-later | Pattern reference only; do not copy implementation expression |
+| Linux kernel tuner drivers (`e4000.c`, `r820t.c`) | Public reference for register-level tuner behavior, named in the tuner sources | GPL-2.0-or-later (`e4000.c`), GPL-2.0 (`r820t.c`) | Interface facts and hardware behavior only; do not copy implementation expression |
+| libairspy (airspyone_host) | Public reference for Airspy command numbers, the fallback rate table and the bias-tee GPIO write, named in `sdr-fox-airspy` | BSD-3-Clause | Interface facts only; if implementation text is ever taken, retain its copyright notice and license text |
 | nusb | Desktop and Android USB dependency | Apache-2.0 OR MIT | Consume through Cargo; preserve resolved license metadata |
 | rusb / libusb | Desktop USB fallback | rusb is permissive; libusb is LGPL-2.1-or-later | Desktop only; review dynamic/static linking obligations before distributing binaries |
 
